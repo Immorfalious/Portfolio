@@ -784,3 +784,23 @@ footer h1 {
     margin: 4px;
   }
 }
+
+/* Keep the capstone work easy to find without changing the original showcase. */
+.capstone-work {
+  margin: 5rem 2rem 4rem 34vw;
+  max-width: 980px;
+  color: var(--text-color);
+}
+.capstone-work h2 { font-size: 3rem; color: var(--main-color); margin-bottom: 1rem; }
+.capstone-intro { font-size: 1.5rem; line-height: 1.65; margin-bottom: 2rem; }
+.capstone-projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.8rem; }
+.capstone-project { background: #181818; border: 1px solid #75250f; border-radius: 12px; padding: 2.2rem; }
+.capstone-project h3 { font-size: 1.9rem; color: #ff724d; margin-bottom: 1rem; }
+.capstone-project p { font-size: 1.35rem; line-height: 1.6; margin-bottom: 1rem; }
+.capstone-project nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+.capstone-project nav a { color: #ff8d70; font-size: 1.3rem; text-decoration: underline; text-underline-offset: 3px; }
+.capstone-project nav a:hover, .capstone-project nav a:focus-visible { color: white; }
+@media (max-width: 900px) {
+  .capstone-work { margin: 4rem 1.5rem; }
+  .capstone-projects { grid-template-columns: 1fr; }
+}
